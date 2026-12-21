@@ -1,0 +1,328 @@
+*{
+    font-family: Chivo sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+.a{
+    text-decoration: none;
+    color: inherit;
+}
+.container {
+    width: 85%;
+    margin: 0 auto;
+}
+.header, .footer {
+    padding: 20px 0;
+}
+.hero-caption{
+    margin-right: 370px;
+    margin-top: 40px;
+    color: rgb(255,255,255);
+    size: 24px;
+    line-height: 29px;
+    font-style: normal;
+    font-family: Chivo sans-serif;
+}
+.HH{
+    margin-right: 100px;
+    size: 54px;
+    line-height: 65px;
+    font-style: normal;
+    font-weight: 900;
+    color: rgb(255,255,255);
+    font-family: Chivo sans-serif;
+}
+.image{
+    margin-right: 200px;
+    size: 28px;
+    line-height: 30px;
+    font-weight: 400;
+    color: rgb(255,255,255);
+    font-style: normal;
+    font-family: Chivo sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .logo img {
+    width: 150px;
+}
+.navbar .nav {
+    list-style: none;
+    padding: 0;
+}
+.navbar .nav-item {
+    display: inline-block;
+    margin: 0 15px;
+}
+.navbar .nav-link {
+    color: #333;
+    font-size: 16px;
+}
+.navbar .social i {
+    margin: 0 10px;
+    font-size: 20px;
+    color: #333;
+}
+
+/* Hero Section */
+.hero-image {
+    background: url("https://preview.colorlib.com/theme/universityedu/assets/img/hero/h1_hero1.jpg") no-repeat center center;
+    background-size: cover;
+    padding: 100px 0;
+    color: #fff;
+}
+.hero-caption {
+    text-align: center;
+}
+.hero-caption span {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.hero-caption h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.hero-caption p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.button {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Sections */
+.section-padding {
+    padding: 60px 0;
+    background-color: #FCF2EB;
+}
+.area-text{
+    size: 18px;
+    font-weight: 400;
+    line-height: 27px;
+    color: rgb(119,119,119);
+    font-style: normal;
+    font-family: Chivo sans-serif;
+}
+.about-caption{
+    color: rgb(50,64,77);
+    font-size: 31px;
+    font-weight: 900;
+    font-style: normal;
+    line-height: 37px;
+    font-family: Chivo sans-serif;
+}
+.heading{
+    margin-bottom: 30px;
+    color: rgb(50,64,77);
+    line-height: 48px;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 40px;
+    margin-top: 60px;
+}
+.section-15{
+    margin-bottom: 40px;
+    color: rgb(0,122,92);
+    line-height: 24px;
+    font-size: 16px;
+}
+.lead{
+    color: rgb(119,119,119);
+    line-height: 27px;
+    font-weight: 400;
+    font-size: 19px;
+    font-style: normal;
+    margin-right: 65px;
+    margin-bottom: 30px;
+}
+.text-1{
+    color: rgb(0,122,92);
+    font-weight: 600;
+    line-height: 31px;
+    font-style: normal;
+    size: 26px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+
+}
+.lead-1{
+    color: rgb(93, 100, 106);
+    line-height: 24px;
+    font-weight: 400;
+    size: 24px;
+    font-style: normal;
+    margin-bottom: 20px;
+    margin-right: 120px;
+    font-family: Chivo sans-serif;
+}
+.heading-1{
+    margin-top: 10px;
+    margin-bottom: 40px;
+    color: rgb(50,64,77);
+    line-height: 37px;
+    font-weight: 900;
+    font-style: normal;
+    size: 31px;
+    margin-left: 20px;
+}
+.FF{
+    margin-left: 40px;
+    color: rgb(0,122,92);
+    line-height: 24px;
+    size: 20px;
+    font-weight: 700;
+}
+.lead-2{
+    color: rgb(50,64,77);
+    line-height: 24px;
+    font-weight: 400;
+    size: 16px;
+    font-style: normal;
+    margin-bottom: 20px;
+    margin-left: 40px;
+}
+.sec2{
+    margin-top: 400px;
+    margin-bottom: 100px;
+}
+ .section-13{
+    margin-top: -700px;
+}
+.section-14{
+    background-color: #F2FBF9;
+    margin-top: 60px;
+}
+.img-1{
+    margin-left: 600px;
+    width: 650px;
+    height: 700px;
+    background-color: #F2FBF9;
+}
+.lead-3{
+    color:rgb(50, 64, 77);
+    line-height: 36px;
+    font-weight: 400;
+    font-size: 24px;
+    font-style: normal;
+    margin-left: 60px;
+    margin-top: 20px;
+}
+.lead-4{
+    color: rgb(119,119,119);
+    line-height: 27px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-right: 70px;
+    margin-bottom: 20px;
+}
+.brand-active {
+    margin-left: 60px;
+    margin-bottom: 50px;
+}
+.blog-img {
+    margin-bottom: 30px;
+}
+.blog-caption h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.blog-caption p {
+    font-size: 16px;
+}
+.brand-area img {
+    max-width: 150px;
+    margin: 10px;
+}
+.visit1{
+    width: 750px;
+    height: 600px;
+}
+.tailor-details{
+    margin-left: 45px;
+    margin-right: 45px;
+}
+.NN{
+    background-color:#007A5C;
+}
+.img-2{
+    margin-left: 50px;
+    color: rgb(255,255,255);
+    margin-top: 30px;
+    line-height: 37px;
+    font-weight: 900;
+    font-size: 31px;
+    font-style: normal;
+}
+.nav-link1{
+    color: rgb(201,214,203);
+    line-height: 30px;
+    font-weight: 400;
+    font-size: 20px;
+    font-style: normal;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+.btn-success{
+    color: rgb(255,255,255);
+    line-height: 24px;
+    font-weight: 500;
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 20px;
+
+}
+/* Footer */
+.footer-12{
+    background-color:#32404D;
+}
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 0;
+}
+.footer-tittle {
+    margin-bottom: 20px;
+    margin-top: 80px;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+.footer ul li {
+    margin-bottom: 10px;
+}
+.footer-form {
+    margin-top: 20px;
+}
+.footer-form input {
+    border: none;
+    padding: 10px;
+    width: 70%;
+}
+.footer-form button {
+    border: none;
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+    margin-left: 230px;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar .nav-item {
+        display: block;
+        margin: 10px 0;
+    }
+} 
